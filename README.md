@@ -1,23 +1,25 @@
 <h1 align="center">Gatin' Dotfiles</h1>
 
-<img src=".github/preview.png" alt="preview"/>
+<img src=".github/preview.jpg" alt="preview"/>
 
 > [!WARNING]
-> Personal repo. Use at your own risk, no support.
+> Personal repo. No support.
 
 ## Stack
 
-- **Terminal:** [Termux-Monet](https://github.com/Termux-Monet/termux-monet)
+- **WM:** [AwesomeWM](https://awesomewm.org/)
+- **Terminal:** [Alacritty](https://alacritty.org/)
+- **Compositor:** [Picom (mod)](https://github.com/gatinSy/picom)
 - **Shell:** [Fish](https://fishshell.com/) + [Fisher](https://github.com/jorgebucaran/fisher)
 - **Prompt:** [Starship](https://starship.rs/)
 - **Editor:** [Neovim](https://neovim.io/) + [LazyVim](https://www.lazyvim.org/)
-- **Colorscheme:** [Rosé-pine](https://rosepinetheme.com/)
-- **Font:** [Maple Mono Nerd Font](https://font.subf.dev/)
+- **Fonts:** [Roboto Condensed](https://fonts.google.com/specimen/Roboto+Condensed) + [Iosevka Curly (Patched)](https://github.com/be5invis/iosevka)
+- **Colorscheme:** [Rosé pine](https://rosepinetheme.com/)
 
 ## Install deps
 
 ```bash
-pkg i -y clang nodejs lua-language-server termux-api neovim eza bat fastfetch fish starship zoxide fzf git gh
+pkg i -y clang nodejs lua-language-server stylua neovim eza bat fastfetch fish starship zoxide fzf git gh fontconfig-utils glibc-repo x11-repo && pkg i -y glibc-runner termux-x11-nightly awesome picom rofi pulseaudio mesa mesa-demos vulkan-loader-generic wget && wget https://github.com/ar37-rs/virgl-angle/releases/download/latest/mesa-vulkan-icd-wrapper_25.0.0-1_aarch64.deb && dpkg -i mesa-vulkan-icd-wrapper_25.0.0-1_aarch64.deb
 ```
 ```fish
 curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source && fisher install jorgebucaran/fisher

@@ -1,0 +1,21 @@
+# ~/.config/alacritty/alacritty.toml
+[general]
+	import = ["rose-pine.toml"]
+
+[window]
+  opacity = 0.50
+  padding = { x = 8, y = 8 }
+#  dynamic_padding = true
+
+[font]
+  size = 13.0
+
+[font.normal]
+  family = "IosevkaTermCurly Nerd Font"
+  style = "Regular"
+[font.italic]
+  family = "IosevkaTermCurly Nerd Font"
+  style = "Italic"
+[font.bold]
+  family ="IosevkaTermCurly Nerd Font"
+  style = "Bold"

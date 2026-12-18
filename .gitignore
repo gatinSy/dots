@@ -2,7 +2,10 @@
 .config/fish/conf.d/*
 !.config/fish/conf.d/aliases.fish
 !.config/fish/conf.d/fzf-theme.fish
-.config/fish/functions
+.config/fish/functions/*
+!.config/fish/functions/tx11start.fish
+!.config/fish/functions/tx11stop.fish
+!.config/fish/functions/opencode.fish
 .config/fish/themes
 .config/fish/fish_plugins
 .config/fish/fish_variables

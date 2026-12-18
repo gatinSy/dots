@@ -3,7 +3,8 @@ return {
   opts = {
     servers = {
       lua_ls = { mason = false },
-      clangd = { mason = false }
-    }
-  }
+      stylua = { mason = false },
+      clangd = { mason = false },
+    },
+  },
 }
