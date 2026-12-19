@@ -16,10 +16,13 @@
 - **Fonts:** [Roboto Condensed](https://fonts.google.com/specimen/Roboto+Condensed) + [Iosevka Curly (Patched)](https://github.com/be5invis/iosevka)
 - **Colorscheme:** [Rosé pine](https://rosepinetheme.com/)
 
-## Install deps
+## Install
 
 ```bash
-pkg i -y clang nodejs lua-language-server stylua neovim eza bat fastfetch fish starship zoxide fzf git gh fontconfig-utils glibc-repo x11-repo && pkg i -y glibc-runner termux-x11-nightly awesome picom rofi pulseaudio mesa mesa-demos vulkan-loader-generic wget && wget https://github.com/ar37-rs/virgl-angle/releases/download/latest/mesa-vulkan-icd-wrapper_25.0.0-1_aarch64.deb && dpkg -i mesa-vulkan-icd-wrapper_25.0.0-1_aarch64.deb
+pkg i -y stow clang nodejs lua-language-server stylua neovim eza bat fastfetch fish starship zoxide fzf git gh fontconfig-utils glibc-repo x11-repo && pkg i -y glibc-runner termux-x11-nightly awesome picom rofi pulseaudio mesa mesa-demos vulkan-loader-generic wget && wget https://github.com/ar37-rs/virgl-angle/releases/download/latest/mesa-vulkan-icd-wrapper_25.0.0-1_aarch64.deb && dpkg -i mesa-vulkan-icd-wrapper_25.0.0-1_aarch64.deb
+```
+```bash
+stow -v -t $HOME alacritty awesome bat eza fastfetch fish nvim picom rofi starship termux fonts icons
 ```
 ```fish
 curl -sL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source && fisher install jorgebucaran/fisher
